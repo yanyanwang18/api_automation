@@ -1,6 +1,5 @@
 import logging
 
-import kwargs
 import requests
 from urllib3.util import url
 
