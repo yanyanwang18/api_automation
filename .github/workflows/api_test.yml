@@ -43,7 +43,7 @@ jobs:
     # 6. 将测试结果上传为 GitHub 制品 (Artifacts)，方便下载查看
     - name: Upload Allure Results
       if: always()  # 无论成功失败都执行
-      uses: actions/upload-artifact@v3
+      uses: actions/upload-artifact@v4
       with:
         name: allure-results
         path: allure_results
