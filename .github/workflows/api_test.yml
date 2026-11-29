@@ -35,6 +35,14 @@ jobs:
       with:
         allure_version: 2.20.1
 
+
+    - name: Start API Service
+      run: |
+    # 假设你的服务启动命令是 python mock_server.py，并且监听 8888 端口
+        python mock_server.py & 
+        sleep 5 # 等5秒让服务启动完毕
+
+
     # 5. 运行 Pytest 并生成 Allure 原始数据
     - name: Run Tests
       run: |
