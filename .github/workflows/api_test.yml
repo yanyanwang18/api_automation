@@ -1,0 +1,49 @@
+# 这是一个 GitHub Actions 工作流配置文件
+name: 🚀 API 自动化测试 CI
+
+# 触发条件：当代码推送到 main 分支，或者有人提交 Pull Request 时触发
+on:
+  push:
+    branches: [ "main" ]
+  pull_request:
+    branches: [ "main" ]
+
+jobs:
+  test:
+    runs-on: ubuntu-latest  # 使用最新的 Ubuntu 服务器作为运行环境
+
+    steps:
+    # 1. 拉取你的代码
+    - name: Checkout code
+      uses: actions/checkout@v3
+
+    # 2. 安装 Python 环境 (指定 Python 3.10)
+    - name: Set up Python
+      uses: actions/setup-python@v4
+      with:
+        python-version: '3.10'
+
+    # 3. 安装项目依赖
+    - name: Install dependencies
+      run: |
+        python -m pip install --upgrade pip
+        pip install -r requirements.txt
+
+    # 4. 安装 Allure 命令行工具 (CI 环境需要手动安装)
+    - name: Install Allure
+      uses: simple-elf/allure-report-action@master
+      with:
+        allure_version: 2.20.1
+
+    # 5. 运行 Pytest 并生成 Allure 原始数据
+    - name: Run Tests
+      run: |
+        pytest test_user.py --alluredir=allure_results --tb=short
+
+    # 6. 将测试结果上传为 GitHub 制品 (Artifacts)，方便下载查看
+    - name: Upload Allure Results
+      if: always()  # 无论成功失败都执行
+      uses: actions/upload-artifact@v3
+      with:
+        name: allure-results
+        path: allure_results

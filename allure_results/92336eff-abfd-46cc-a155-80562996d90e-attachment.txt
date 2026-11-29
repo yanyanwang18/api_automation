@@ -1,0 +1,3 @@
+[32mINFO    [0m ApiTest:logging_session.py:12 [GET] http://127.0.0.1:8888/users
+[32mINFO    [0m ApiTest:logging_session.py:24   Status: 401
+[35mDEBUG   [0m ApiTest:logging_session.py:26   Response: {'error': '未授权'}

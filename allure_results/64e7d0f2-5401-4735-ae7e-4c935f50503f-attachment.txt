@@ -1,0 +1,5 @@
+2026-11-28 15:31:01,243 - INFO - [POST] http://127.0.0.1:8888/login
+2026-11-28 15:31:01,244 - DEBUG - json
+2026-11-28 15:31:01,244 - DEBUG -   Body(JSON): {'email': 'eve.holt@reqres.in', 'password': 'cityslicka'}
+2026-11-28 15:31:01,249 - INFO -   Status: 200
+2026-11-28 15:31:01,250 - DEBUG -   Response: {'token': 'test_token_123'}

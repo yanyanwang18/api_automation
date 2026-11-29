@@ -1,0 +1,5 @@
+2026-11-28 15:31:01,363 - INFO - [POST] http://127.0.0.1:8888/login
+2026-11-28 15:31:01,363 - DEBUG - json
+2026-11-28 15:31:01,363 - DEBUG -   Body(JSON): {'password': 'cityslicka'}
+2026-11-28 15:31:01,365 - INFO -   Status: 401
+2026-11-28 15:31:01,366 - DEBUG -   Response: {'error': '账号或密码错误'}

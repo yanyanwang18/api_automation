@@ -1,0 +1,30 @@
+- case_name: normal_login
+  payload:
+    email: "eve.holt@reqres.in"
+    password: "cityslicka"
+  expected_code: 200
+
+- case_name: wrong_password
+  payload:
+    email: "eve.holt@reqres.in"
+    password: "wrong_password"
+  expected_code: 401
+  expected_msg: "账号或密码错误"
+
+
+- case_name: missing_password
+  payload:
+    email: "eve.holt@reqres.in"
+  expected_code: 401
+  expected_msg: "账号或密码错误"
+
+- case_name: missing_email
+  payload:
+    password: "cityslicka"
+  expected_code: 401
+  expected_msg: "账号或密码错误"
+
+- case_name: empty_body
+  payload: {}
+  expected_code: 401
+  expected_msg: "账号或密码错误"
