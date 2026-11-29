@@ -2,7 +2,7 @@ import json
 
 
 class AssertHelper:
-    """接口断言助手：把重复的 assert 收口到一个地方"""
+    ""接口断言助手：把重复的 assert 收口到一个地方""
 
     @staticmethod
     def status_code(response, expected, msg=""):
