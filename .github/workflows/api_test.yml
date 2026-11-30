@@ -1,7 +1,5 @@
-# 这是一个 GitHub Actions 工作流配置文件
-name: 🚀 API 自动化测试 CI
+name: API 自动化测试 CI
 
-# 触发条件：当代码推送到 main 分支，或者有人提交 Pull Request 时触发
 on:
   push:
     branches: [ "main" ]
@@ -10,46 +8,59 @@ on:
 
 jobs:
   test:
-    runs-on: ubuntu-latest  # 使用最新的 Ubuntu 服务器作为运行环境
+    runs-on: ubuntu-latest
 
     steps:
-    # 1. 拉取你的代码
-    - name: Checkout code
-      uses: actions/checkout@v3
+      # 1. 拉取代码
+      - name: Checkout code
+        uses: actions/checkout@v4
 
-    # 2. 安装 Python 环境 (指定 Python 3.10)
-    - name: Set up Python
-      uses: actions/setup-python@v4
-      with:
-        python-version: '3.10'
+      # 2. 安装 Python 环境
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.10'
 
-    # 3. 安装项目依赖
-    - name: Install dependencies
-      run: |
-        python -m pip install --upgrade pip
-        pip install -r requirements.txt
+      # 3. 安装项目依赖
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt
+          pip install pytest pytest-cov allure-pytest requests
 
-    # 4. 安装 Allure 命令行工具 (CI 环境需要手动安装)
-    - name: Install Allure
-      uses: simple-elf/allure-report-action@master
-      with:
-        allure_version: 2.20.1
-    - name: Start API Service
-      run: |
-    # 假设你的服务启动命令是 python mock_server.py，并且监听 8888 端口
-        python mock_server.py & 
-        sleep 5 # 等5秒让服务启动完毕
+      # 4. 安装 Allure 命令行工具
+      - name: Install Allure
+        uses: simple-elf/allure-report-action@master
+        with:
+          allure_version: 2.20.1
 
+      # 5. 启动 API 服务并运行测试 (关键合并步骤)
+      - name: Start API Service and Run Tests
+        run: |
+          # 启动 mock 服务并重定向日志到文件
+          python mock_server.py > server.log 2>&1 &
+          # 等待服务启动
+          sleep 5
+          # 运行 pytest
+          pytest test_user.py test_posts.py --cov=. --cov-report=html --alluredir=allure_results --tb=short
 
-    # 5. 运行 Pytest 并生成 Allure 原始数据
-    - name: Run Tests
-      run: |
-        pytest test_user.py --alluredir=allure_results --tb=short
+      # 6. 打印服务日志 (如果测试失败，方便排查)
+      - name: Print Server Log on Failure
+        if: failure()
+        run: cat server.log
 
-    # 6. 将测试结果上传为 GitHub 制品 (Artifacts)，方便下载查看
-    - name: Upload Allure Results
-      if: always()  # 无论成功失败都执行
-      uses: actions/upload-artifact@v4
-      with:
-        name: allure-results
-        path: allure_results
+      # 7. 上传 Allure 结果
+      - name: Upload Allure Results
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: allure-results
+          path: allure_results/
+
+      # 8. 上传覆盖率报告
+      - name: Upload Coverage Report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: html-coverage-report
+          path: htmlcov/
