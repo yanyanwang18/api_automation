@@ -1,0 +1,10 @@
+2026-11-30 03:31:46,502 - INFO - [POST] http://127.0.0.1:8888/posts
+2026-11-30 03:31:46,502 - DEBUG - json
+2026-11-30 03:31:46,502 - DEBUG -   Body(JSON): {'title': '链路测试文章', 'content': '这是自动化创建内容'}
+2026-11-30 03:31:46,503 - INFO -   Status: 201
+2026-11-30 03:31:46,503 - DEBUG -   Response: {'author': 'eve.holt@reqres.in', 'content': '这是自动化创建内容', 'id': 102, 'title': '链路测试文章'}
+2026-11-30 03:31:46,504 - INFO - [GET] http://127.0.0.1:8888/posts/102
+2026-11-30 03:31:46,505 - INFO -   Status: 200
+2026-11-30 03:31:46,505 - DEBUG -   Response: {'author': 'eve.holt@reqres.in', 'content': '这是自动化创建内容', 'id': 102, 'title': '链路测试文章'}
+2026-11-30 03:31:46,506 - INFO - [DELETE] http://127.0.0.1:8888/posts/102
+2026-11-30 03:31:46,507 - INFO -   Status: 204

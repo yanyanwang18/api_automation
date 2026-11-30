@@ -1,0 +1,8 @@
+[32mINFO    [0m ApiTest:logging_session.py:12 [POST] http://127.0.0.1:8888/login
+[35mDEBUG   [0m ApiTest:logging_session.py:15 json
+[35mDEBUG   [0m ApiTest:logging_session.py:16   Body(JSON): {'email': 'eve.holt@reqres.in', 'password': 'cityslicka'}
+[32mINFO    [0m ApiTest:logging_session.py:24   Status: 200
+[35mDEBUG   [0m ApiTest:logging_session.py:26   Response: {'token': 'test_token_123'}
+[32mINFO    [0m ApiTest:logging_session.py:12 [GET] http://127.0.0.1:8888/users
+[32mINFO    [0m ApiTest:logging_session.py:24   Status: 200
+[35mDEBUG   [0m ApiTest:logging_session.py:26   Response: {'data': [{'email': 'eve.holt@reqres.in', 'id': 1}]}

@@ -1,0 +1,556 @@
+2026-11-28 12:26:51,842 - INFO - [POST] http://127.0.0.1:8888/login
+2026-11-28 12:26:51,842 - DEBUG - json
+2026-11-28 12:26:51,842 - DEBUG -   Body(JSON): {'email': 'eve.holt@reqres.in', 'password': 'cityslicka'}
+2026-11-28 12:26:51,860 - INFO -   Status: 200
+2026-11-28 12:26:51,860 - DEBUG -   Response: {'token': 'test_token_123'}
+2026-11-28 12:26:51,861 - INFO - [GET] http://127.0.0.1:8888/users
+2026-11-28 12:26:51,865 - INFO -   Status: 200
+2026-11-28 12:26:51,865 - DEBUG -   Response: {'data': [{'email': 'eve.holt@reqres.in', 'id': 1}]}
+2026-11-28 12:28:59,009 - INFO - [POST] http://127.0.0.1:8888/login
+2026-11-28 12:28:59,009 - DEBUG - json
+2026-11-28 12:28:59,009 - DEBUG -   Body(JSON): {'email': 'eve.holt@reqres.in', 'password': 'cityslicka'}
+2026-11-28 12:28:59,015 - INFO -   Status: 200
+2026-11-28 12:28:59,015 - DEBUG -   Response: {'token': 'test_token_123'}
+2026-11-28 12:28:59,016 - INFO - [GET] http://127.0.0.1:8888/users
+2026-11-28 12:28:59,019 - INFO -   Status: 200
+2026-11-28 12:28:59,019 - DEBUG -   Response: {'data': [{'email': 'eve.holt@reqres.in', 'id': 1}]}
+2026-11-28 12:33:52,672 - INFO - [POST] http://127.0.0.1:8888/login
+2026-11-28 12:33:52,673 - DEBUG - json
+2026-11-28 12:33:52,673 - DEBUG -   Body(JSON): {'email': 'eve.holt@reqres.in', 'password': 'cityslicka'}
+2026-11-28 12:33:52,678 - INFO -   Status: 200
+2026-11-28 12:33:52,678 - DEBUG -   Response: {'token': 'test_token_123'}
+2026-11-28 12:36:32,814 - INFO - [GET] http://127.0.0.1:8888/users
+2026-11-28 12:36:32,841 - INFO -   Status: 200
+2026-11-28 12:36:32,841 - DEBUG -   Response: {'data': [{'email': 'eve.holt@reqres.in', 'id': 1}]}
+2026-11-28 12:40:02,375 - INFO - [POST] http://127.0.0.1:8888/login
+2026-11-28 12:40:02,375 - DEBUG - json
+2026-11-28 12:40:02,375 - DEBUG -   Body(JSON): {'email': 'eve.holt@reqres.in', 'password': 'cityslicka'}
+2026-11-28 12:40:02,380 - INFO -   Status: 200
+2026-11-28 12:40:02,380 - DEBUG -   Response: {'token': 'test_token_123'}
+2026-11-28 12:40:08,627 - INFO - [GET] http://127.0.0.1:8888/users
+2026-11-28 12:40:08,654 - INFO -   Status: 200
+2026-11-28 12:40:08,654 - DEBUG -   Response: {'data': [{'email': 'eve.holt@reqres.in', 'id': 1}]}
+2026-11-28 12:42:20,106 - INFO - [POST] http://127.0.0.1:8888/login
+2026-11-28 12:42:20,106 - DEBUG - json
+2026-11-28 12:42:20,106 - DEBUG -   Body(JSON): {'email': 'eve.holt@reqres.in', 'password': 'cityslicka'}
+2026-11-28 12:42:20,129 - INFO -   Status: 200
+2026-11-28 12:42:20,130 - DEBUG -   Response: {'token': 'test_token_123'}
+2026-11-28 12:42:38,084 - INFO - [GET] http://127.0.0.1:8888/users
+2026-11-28 12:42:38,114 - INFO -   Status: 200
+2026-11-28 12:42:38,114 - DEBUG -   Response: {'data': [{'email': 'eve.holt@reqres.in', 'id': 1}]}
+2026-11-28 15:10:50,292 - INFO - [POST] http://127.0.0.1:8888/login
+2026-11-28 15:10:50,292 - DEBUG - json
+2026-11-28 15:10:50,293 - DEBUG -   Body(JSON): {'email': 'eve.holt@reqres.in', 'password': 'cityslicka'}
+2026-11-28 15:10:50,305 - INFO -   Status: 200
+2026-11-28 15:10:50,306 - DEBUG -   Response: {'token': 'test_token_123'}
+2026-11-28 15:10:50,307 - INFO - [GET] http://127.0.0.1:8888/users
+2026-11-28 15:10:50,312 - INFO -   Status: 200
+2026-11-28 15:10:50,312 - DEBUG -   Response: {'data': [{'email': 'eve.holt@reqres.in', 'id': 1}]}
+2026-11-28 15:20:59,436 - INFO - [POST] http://127.0.0.1:8888/login
+2026-11-28 15:20:59,436 - DEBUG - json
+2026-11-28 15:20:59,437 - DEBUG -   Body(JSON): {'email': 'eve.holt@reqres.in', 'password': 'cityslicka'}
+2026-11-28 15:20:59,443 - INFO -   Status: 200
+2026-11-28 15:20:59,444 - DEBUG -   Response: {'token': 'test_token_123'}
+2026-11-28 15:20:59,516 - INFO - [POST] http://127.0.0.1:8888/login
+2026-11-28 15:20:59,516 - DEBUG - json
+2026-11-28 15:20:59,516 - DEBUG -   Body(JSON): {'email': 'eve.holt@reqres.in', 'password': 'wrong_password'}
+2026-11-28 15:20:59,540 - INFO -   Status: 401
+2026-11-28 15:20:59,541 - DEBUG -   Response: {'error': '账号或密码错误'}
+2026-11-28 15:20:59,545 - INFO - [POST] http://127.0.0.1:8888/login
+2026-11-28 15:20:59,545 - DEBUG - json
+2026-11-28 15:20:59,545 - DEBUG -   Body(JSON): {'email': 'eve.holt@reqres.in'}
+2026-11-28 15:20:59,549 - INFO -   Status: 401
+2026-11-28 15:20:59,549 - DEBUG -   Response: {'error': '账号或密码错误'}
+2026-11-28 15:20:59,556 - INFO - [POST] http://127.0.0.1:8888/login
+2026-11-28 15:20:59,556 - DEBUG - json
+2026-11-28 15:20:59,556 - DEBUG -   Body(JSON): {'password': 'cityslicka'}
+2026-11-28 15:20:59,573 - INFO -   Status: 401
+2026-11-28 15:20:59,574 - DEBUG -   Response: {'error': '账号或密码错误'}
+2026-11-28 15:20:59,579 - INFO - [POST] http://127.0.0.1:8888/login
+2026-11-28 15:20:59,580 - DEBUG - json
+2026-11-28 15:20:59,580 - DEBUG -   Body(JSON): {}
+2026-11-28 15:20:59,603 - INFO -   Status: 401
+2026-11-28 15:20:59,604 - DEBUG -   Response: {'error': '账号或密码错误'}
+2026-11-28 15:20:59,608 - INFO - [POST] http://127.0.0.1:8888/login
+2026-11-28 15:20:59,608 - DEBUG - json
+2026-11-28 15:20:59,609 - DEBUG -   Body(JSON): {'email': 'eve.holt@reqres.in', 'password': 'cityslicka'}
+2026-11-28 15:20:59,636 - INFO -   Status: 200
+2026-11-28 15:20:59,636 - DEBUG -   Response: {'token': 'test_token_123'}
+2026-11-28 15:20:59,637 - INFO - [GET] http://127.0.0.1:8888/users
+2026-11-28 15:20:59,642 - INFO -   Status: 200
+2026-11-28 15:20:59,642 - DEBUG -   Response: {'data': [{'email': 'eve.holt@reqres.in', 'id': 1}]}
+2026-11-28 15:20:59,644 - INFO - [GET] http://127.0.0.1:8888/users
+2026-11-28 15:20:59,647 - INFO -   Status: 401
+2026-11-28 15:20:59,648 - DEBUG -   Response: {'error': '未授权'}
+2026-11-28 15:21:21,745 - INFO - [POST] http://127.0.0.1:8888/login
+2026-11-28 15:21:21,746 - DEBUG - json
+2026-11-28 15:21:21,746 - DEBUG -   Body(JSON): {'email': 'eve.holt@reqres.in', 'password': 'cityslicka'}
+2026-11-28 15:21:21,753 - INFO -   Status: 200
+2026-11-28 15:21:21,753 - DEBUG -   Response: {'token': 'test_token_123'}
+2026-11-28 15:21:21,755 - INFO - [POST] http://127.0.0.1:8888/login
+2026-11-28 15:21:21,756 - DEBUG - json
+2026-11-28 15:21:21,756 - DEBUG -   Body(JSON): {'email': 'eve.holt@reqres.in', 'password': 'wrong_password'}
+2026-11-28 15:21:21,760 - INFO -   Status: 401
+2026-11-28 15:21:21,760 - DEBUG -   Response: {'error': '账号或密码错误'}
+2026-11-28 15:21:21,762 - INFO - [POST] http://127.0.0.1:8888/login
+2026-11-28 15:21:21,762 - DEBUG - json
+2026-11-28 15:21:21,763 - DEBUG -   Body(JSON): {'email': 'eve.holt@reqres.in'}
+2026-11-28 15:21:21,767 - INFO -   Status: 401
+2026-11-28 15:21:21,767 - DEBUG -   Response: {'error': '账号或密码错误'}
+2026-11-28 15:21:21,770 - INFO - [POST] http://127.0.0.1:8888/login
+2026-11-28 15:21:21,770 - DEBUG - json
+2026-11-28 15:21:21,770 - DEBUG -   Body(JSON): {'password': 'cityslicka'}
+2026-11-28 15:21:21,774 - INFO -   Status: 401
+2026-11-28 15:21:21,775 - DEBUG -   Response: {'error': '账号或密码错误'}
+2026-11-28 15:21:21,777 - INFO - [POST] http://127.0.0.1:8888/login
+2026-11-28 15:21:21,778 - DEBUG - json
+2026-11-28 15:21:21,778 - DEBUG -   Body(JSON): {}
+2026-11-28 15:21:21,799 - INFO -   Status: 401
+2026-11-28 15:21:21,799 - DEBUG -   Response: {'error': '账号或密码错误'}
+2026-11-28 15:21:21,800 - INFO - [POST] http://127.0.0.1:8888/login
+2026-11-28 15:21:21,801 - DEBUG - json
+2026-11-28 15:21:21,801 - DEBUG -   Body(JSON): {'email': 'eve.holt@reqres.in', 'password': 'cityslicka'}
+2026-11-28 15:21:21,804 - INFO -   Status: 200
+2026-11-28 15:21:21,805 - DEBUG -   Response: {'token': 'test_token_123'}
+2026-11-28 15:21:21,807 - INFO - [GET] http://127.0.0.1:8888/users
+2026-11-28 15:21:21,830 - INFO -   Status: 200
+2026-11-28 15:21:21,831 - DEBUG -   Response: {'data': [{'email': 'eve.holt@reqres.in', 'id': 1}]}
+2026-11-28 15:21:21,833 - INFO - [GET] http://127.0.0.1:8888/users
+2026-11-28 15:21:21,837 - INFO -   Status: 401
+2026-11-28 15:21:21,837 - DEBUG -   Response: {'error': '未授权'}
+2026-11-28 15:21:42,088 - INFO - [POST] http://127.0.0.1:8888/login
+2026-11-28 15:21:42,089 - DEBUG - json
+2026-11-28 15:21:42,089 - DEBUG -   Body(JSON): {'email': 'eve.holt@reqres.in', 'password': 'cityslicka'}
+2026-11-28 15:21:42,093 - INFO -   Status: 200
+2026-11-28 15:21:42,093 - DEBUG -   Response: {'token': 'test_token_123'}
+2026-11-28 15:21:42,095 - INFO - [POST] http://127.0.0.1:8888/login
+2026-11-28 15:21:42,095 - DEBUG - json
+2026-11-28 15:21:42,095 - DEBUG -   Body(JSON): {'email': 'eve.holt@reqres.in', 'password': 'wrong_password'}
+2026-11-28 15:21:42,118 - INFO -   Status: 401
+2026-11-28 15:21:42,118 - DEBUG -   Response: {'error': '账号或密码错误'}
+2026-11-28 15:21:42,120 - INFO - [POST] http://127.0.0.1:8888/login
+2026-11-28 15:21:42,120 - DEBUG - json
+2026-11-28 15:21:42,120 - DEBUG -   Body(JSON): {'email': 'eve.holt@reqres.in'}
+2026-11-28 15:21:42,133 - INFO -   Status: 401
+2026-11-28 15:21:42,134 - DEBUG -   Response: {'error': '账号或密码错误'}
+2026-11-28 15:21:42,135 - INFO - [POST] http://127.0.0.1:8888/login
+2026-11-28 15:21:42,135 - DEBUG - json
+2026-11-28 15:21:42,136 - DEBUG -   Body(JSON): {'password': 'cityslicka'}
+2026-11-28 15:21:42,138 - INFO -   Status: 401
+2026-11-28 15:21:42,138 - DEBUG -   Response: {'error': '账号或密码错误'}
+2026-11-28 15:21:42,140 - INFO - [POST] http://127.0.0.1:8888/login
+2026-11-28 15:21:42,141 - DEBUG - json
+2026-11-28 15:21:42,141 - DEBUG -   Body(JSON): {}
+2026-11-28 15:21:42,145 - INFO -   Status: 401
+2026-11-28 15:21:42,146 - DEBUG -   Response: {'error': '账号或密码错误'}
+2026-11-28 15:21:42,148 - INFO - [POST] http://127.0.0.1:8888/login
+2026-11-28 15:21:42,148 - DEBUG - json
+2026-11-28 15:21:42,148 - DEBUG -   Body(JSON): {'email': 'eve.holt@reqres.in', 'password': 'cityslicka'}
+2026-11-28 15:21:42,165 - INFO -   Status: 200
+2026-11-28 15:21:42,166 - DEBUG -   Response: {'token': 'test_token_123'}
+2026-11-28 15:21:42,167 - INFO - [GET] http://127.0.0.1:8888/users
+2026-11-28 15:21:42,170 - INFO -   Status: 200
+2026-11-28 15:21:42,171 - DEBUG -   Response: {'data': [{'email': 'eve.holt@reqres.in', 'id': 1}]}
+2026-11-28 15:21:42,173 - INFO - [GET] http://127.0.0.1:8888/users
+2026-11-28 15:21:42,176 - INFO -   Status: 401
+2026-11-28 15:21:42,176 - DEBUG -   Response: {'error': '未授权'}
+2026-11-28 15:31:01,243 - INFO - [POST] http://127.0.0.1:8888/login
+2026-11-28 15:31:01,244 - DEBUG - json
+2026-11-28 15:31:01,244 - DEBUG -   Body(JSON): {'email': 'eve.holt@reqres.in', 'password': 'cityslicka'}
+2026-11-28 15:31:01,249 - INFO -   Status: 200
+2026-11-28 15:31:01,250 - DEBUG -   Response: {'token': 'test_token_123'}
+2026-11-28 15:31:01,276 - INFO - [POST] http://127.0.0.1:8888/login
+2026-11-28 15:31:01,277 - DEBUG - json
+2026-11-28 15:31:01,277 - DEBUG -   Body(JSON): {'email': 'eve.holt@reqres.in', 'password': 'wrong_password'}
+2026-11-28 15:31:01,294 - INFO -   Status: 401
+2026-11-28 15:31:01,295 - DEBUG -   Response: {'error': '账号或密码错误'}
+2026-11-28 15:31:01,317 - INFO - [POST] http://127.0.0.1:8888/login
+2026-11-28 15:31:01,317 - DEBUG - json
+2026-11-28 15:31:01,317 - DEBUG -   Body(JSON): {'email': 'eve.holt@reqres.in'}
+2026-11-28 15:31:01,340 - INFO -   Status: 401
+2026-11-28 15:31:01,340 - DEBUG -   Response: {'error': '账号或密码错误'}
+2026-11-28 15:31:01,363 - INFO - [POST] http://127.0.0.1:8888/login
+2026-11-28 15:31:01,363 - DEBUG - json
+2026-11-28 15:31:01,363 - DEBUG -   Body(JSON): {'password': 'cityslicka'}
+2026-11-28 15:31:01,365 - INFO -   Status: 401
+2026-11-28 15:31:01,366 - DEBUG -   Response: {'error': '账号或密码错误'}
+2026-11-28 15:31:01,388 - INFO - [POST] http://127.0.0.1:8888/login
+2026-11-28 15:31:01,388 - DEBUG - json
+2026-11-28 15:31:01,388 - DEBUG -   Body(JSON): {}
+2026-11-28 15:31:01,392 - INFO -   Status: 401
+2026-11-28 15:31:01,393 - DEBUG -   Response: {'error': '账号或密码错误'}
+2026-11-28 15:31:01,418 - INFO - [POST] http://127.0.0.1:8888/login
+2026-11-28 15:31:01,418 - DEBUG - json
+2026-11-28 15:31:01,419 - DEBUG -   Body(JSON): {'email': 'eve.holt@reqres.in', 'password': 'cityslicka'}
+2026-11-28 15:31:01,435 - INFO -   Status: 200
+2026-11-28 15:31:01,435 - DEBUG -   Response: {'token': 'test_token_123'}
+2026-11-28 15:31:01,437 - INFO - [GET] http://127.0.0.1:8888/users
+2026-11-28 15:31:01,450 - INFO -   Status: 200
+2026-11-28 15:31:01,451 - DEBUG -   Response: {'data': [{'email': 'eve.holt@reqres.in', 'id': 1}]}
+2026-11-28 15:31:01,475 - INFO - [GET] http://127.0.0.1:8888/users
+2026-11-28 15:31:01,498 - INFO -   Status: 401
+2026-11-28 15:31:01,499 - DEBUG -   Response: {'error': '未授权'}
+2026-11-28 16:25:49,866 - INFO - [POST] http://127.0.0.1:8888/login
+2026-11-28 16:25:49,866 - DEBUG - json
+2026-11-28 16:25:49,866 - DEBUG -   Body(JSON): {'email': 'eve.holt@reqres.in', 'password': 'cityslicka'}
+2026-11-28 16:25:49,883 - INFO -   Status: 200
+2026-11-28 16:25:49,883 - DEBUG -   Response: {'token': 'test_token_123'}
+2026-11-28 16:25:49,885 - INFO - [GET] http://127.0.0.1:8888/users
+2026-11-28 16:25:49,901 - INFO -   Status: 200
+2026-11-28 16:25:49,903 - DEBUG -   Response: {'data': [{'email': 'eve.holt@reqres.in', 'id': 1}]}
+2026-11-28 16:25:49,925 - INFO - [GET] http://127.0.0.1:8888/users
+2026-11-28 16:25:49,951 - INFO -   Status: 401
+2026-11-28 16:25:49,951 - DEBUG -   Response: {'error': '未授权'}
+2026-11-28 16:27:33,472 - INFO - [POST] http://127.0.0.1:8888/login
+2026-11-28 16:27:33,472 - DEBUG - json
+2026-11-28 16:27:33,472 - DEBUG -   Body(JSON): {'email': 'eve.holt@reqres.in', 'password': 'cityslicka'}
+2026-11-28 16:27:33,476 - INFO -   Status: 200
+2026-11-28 16:27:33,477 - DEBUG -   Response: {'token': 'test_token_123'}
+2026-11-28 16:27:33,489 - INFO - [POST] http://127.0.0.1:8888/login
+2026-11-28 16:27:33,490 - DEBUG - json
+2026-11-28 16:27:33,490 - DEBUG -   Body(JSON): {'email': 'eve.holt@reqres.in', 'password': 'wrong_password'}
+2026-11-28 16:27:33,507 - INFO -   Status: 401
+2026-11-28 16:27:33,507 - DEBUG -   Response: {'error': '账号或密码错误'}
+2026-11-28 16:27:33,546 - INFO - [POST] http://127.0.0.1:8888/login
+2026-11-28 16:27:33,546 - DEBUG - json
+2026-11-28 16:27:33,546 - DEBUG -   Body(JSON): {'email': 'eve.holt@reqres.in'}
+2026-11-28 16:27:33,568 - INFO -   Status: 401
+2026-11-28 16:27:33,569 - DEBUG -   Response: {'error': '账号或密码错误'}
+2026-11-28 16:27:33,592 - INFO - [POST] http://127.0.0.1:8888/login
+2026-11-28 16:27:33,592 - DEBUG - json
+2026-11-28 16:27:33,592 - DEBUG -   Body(JSON): {'password': 'cityslicka'}
+2026-11-28 16:27:33,614 - INFO -   Status: 401
+2026-11-28 16:27:33,615 - DEBUG -   Response: {'error': '账号或密码错误'}
+2026-11-28 16:27:33,638 - INFO - [POST] http://127.0.0.1:8888/login
+2026-11-28 16:27:33,639 - DEBUG - json
+2026-11-28 16:27:33,639 - DEBUG -   Body(JSON): {}
+2026-11-28 16:27:33,660 - INFO -   Status: 401
+2026-11-28 16:27:33,660 - DEBUG -   Response: {'error': '账号或密码错误'}
+2026-11-28 16:27:33,700 - INFO - [POST] http://127.0.0.1:8888/login
+2026-11-28 16:27:33,700 - DEBUG - json
+2026-11-28 16:27:33,700 - DEBUG -   Body(JSON): {'email': 'eve.holt@reqres.in', 'password': 'cityslicka'}
+2026-11-28 16:27:33,724 - INFO -   Status: 200
+2026-11-28 16:27:33,724 - DEBUG -   Response: {'token': 'test_token_123'}
+2026-11-28 16:27:33,726 - INFO - [GET] http://127.0.0.1:8888/users
+2026-11-28 16:27:33,739 - INFO -   Status: 200
+2026-11-28 16:27:33,740 - DEBUG -   Response: {'data': [{'email': 'eve.holt@reqres.in', 'id': 1}]}
+2026-11-28 16:27:33,760 - INFO - [GET] http://127.0.0.1:8888/users
+2026-11-28 16:27:33,785 - INFO -   Status: 401
+2026-11-28 16:27:33,785 - DEBUG -   Response: {'error': '未授权'}
+2026-11-29 10:41:55,918 - INFO - [POST] http://127.0.0.1:8888/login
+2026-11-29 10:41:55,919 - DEBUG - json
+2026-11-29 10:41:55,919 - DEBUG -   Body(JSON): {'email': 'eve.holt@reqres.in', 'password': 'cityslicka'}
+2026-11-29 10:41:55,926 - INFO -   Status: 200
+2026-11-29 10:41:55,927 - DEBUG -   Response: {'token': 'test_token_123'}
+2026-11-29 10:41:55,946 - INFO - [POST] http://127.0.0.1:8888/login
+2026-11-29 10:41:55,946 - DEBUG - json
+2026-11-29 10:41:55,947 - DEBUG -   Body(JSON): {'email': 'eve.holt@reqres.in', 'password': 'wrong_password'}
+2026-11-29 10:41:55,952 - INFO -   Status: 401
+2026-11-29 10:41:55,952 - DEBUG -   Response: {'error': '账号或密码错误'}
+2026-11-29 10:41:55,985 - INFO - [POST] http://127.0.0.1:8888/login
+2026-11-29 10:41:55,985 - DEBUG - json
+2026-11-29 10:41:55,985 - DEBUG -   Body(JSON): {'email': 'eve.holt@reqres.in'}
+2026-11-29 10:41:55,989 - INFO -   Status: 401
+2026-11-29 10:41:55,989 - DEBUG -   Response: {'error': '账号或密码错误'}
+2026-11-29 10:41:56,015 - INFO - [POST] http://127.0.0.1:8888/login
+2026-11-29 10:41:56,015 - DEBUG - json
+2026-11-29 10:41:56,015 - DEBUG -   Body(JSON): {'password': 'cityslicka'}
+2026-11-29 10:41:56,019 - INFO -   Status: 401
+2026-11-29 10:41:56,020 - DEBUG -   Response: {'error': '账号或密码错误'}
+2026-11-29 10:41:56,041 - INFO - [POST] http://127.0.0.1:8888/login
+2026-11-29 10:41:56,042 - DEBUG - json
+2026-11-29 10:41:56,042 - DEBUG -   Body(JSON): {}
+2026-11-29 10:41:56,062 - INFO -   Status: 401
+2026-11-29 10:41:56,062 - DEBUG -   Response: {'error': '账号或密码错误'}
+2026-11-29 10:41:56,084 - INFO - [POST] http://127.0.0.1:8888/login
+2026-11-29 10:41:56,084 - DEBUG - json
+2026-11-29 10:41:56,084 - DEBUG -   Body(JSON): {'email': 'eve.holt@reqres.in', 'password': 'cityslicka'}
+2026-11-29 10:41:56,110 - INFO -   Status: 200
+2026-11-29 10:41:56,110 - DEBUG -   Response: {'token': 'test_token_123'}
+2026-11-29 10:41:56,111 - INFO - [GET] http://127.0.0.1:8888/users
+2026-11-29 10:41:56,126 - INFO -   Status: 200
+2026-11-29 10:41:56,126 - DEBUG -   Response: {'data': [{'email': 'eve.holt@reqres.in', 'id': 1}]}
+2026-11-29 10:41:56,154 - INFO - [GET] http://127.0.0.1:8888/users
+2026-11-29 10:41:56,158 - INFO -   Status: 401
+2026-11-29 10:41:56,158 - DEBUG -   Response: {'error': '未授权'}
+2026-11-29 15:44:56,455 - INFO - [POST] http://127.0.0.1:8888/login
+2026-11-29 15:44:56,456 - DEBUG - json
+2026-11-29 15:44:56,456 - DEBUG -   Body(JSON): {'email': 'eve.holt@reqres.in', 'password': 'cityslicka'}
+2026-11-29 15:44:59,547 - INFO - [POST] http://127.0.0.1:8888/posts
+2026-11-29 15:44:59,548 - DEBUG - json
+2026-11-29 15:44:59,548 - DEBUG -   Body(JSON): {'title': '越权创建'}
+2026-11-29 15:45:01,744 - INFO - [POST] http://127.0.0.1:8888/login
+2026-11-29 15:45:01,745 - DEBUG - json
+2026-11-29 15:45:01,745 - DEBUG -   Body(JSON): {'email': 'eve.holt@reqres.in', 'password': 'cityslicka'}
+2026-11-29 15:45:03,959 - INFO - [POST] http://127.0.0.1:8888/login
+2026-11-29 15:45:03,960 - DEBUG - json
+2026-11-29 15:45:03,960 - DEBUG -   Body(JSON): {'email': 'eve.holt@reqres.in', 'password': 'wrong_password'}
+2026-11-29 15:45:06,180 - INFO - [POST] http://127.0.0.1:8888/login
+2026-11-29 15:45:06,181 - DEBUG - json
+2026-11-29 15:45:06,181 - DEBUG -   Body(JSON): {'email': 'eve.holt@reqres.in'}
+2026-11-29 15:45:08,371 - INFO - [POST] http://127.0.0.1:8888/login
+2026-11-29 15:45:08,372 - DEBUG - json
+2026-11-29 15:45:08,372 - DEBUG -   Body(JSON): {'password': 'cityslicka'}
+2026-11-29 15:45:10,578 - INFO - [POST] http://127.0.0.1:8888/login
+2026-11-29 15:45:10,579 - DEBUG - json
+2026-11-29 15:45:10,579 - DEBUG -   Body(JSON): {}
+2026-11-29 15:45:12,776 - INFO - [POST] http://127.0.0.1:8888/login
+2026-11-29 15:45:12,776 - DEBUG - json
+2026-11-29 15:45:12,776 - DEBUG -   Body(JSON): {'email': 'eve.holt@reqres.in', 'password': 'cityslicka'}
+2026-11-29 15:45:15,006 - INFO - [GET] http://127.0.0.1:8888/users
+2026-11-29 15:46:07,649 - INFO - [POST] http://127.0.0.1:8888/login
+2026-11-29 15:46:07,650 - DEBUG - json
+2026-11-29 15:46:07,650 - DEBUG -   Body(JSON): {'email': 'eve.holt@reqres.in', 'password': 'cityslicka'}
+2026-11-29 15:46:07,658 - INFO -   Status: 200
+2026-11-29 15:46:07,658 - DEBUG -   Response: {'token': 'test_token_123'}
+2026-11-29 15:46:07,660 - INFO - [POST] http://127.0.0.1:8888/posts
+2026-11-29 15:46:07,660 - DEBUG - json
+2026-11-29 15:46:07,661 - DEBUG -   Body(JSON): {'title': '新建文章', 'content': '正文内容'}
+2026-11-29 15:46:07,689 - INFO -   Status: 201
+2026-11-29 15:46:07,689 - DEBUG -   Response: {'author': 'eve.holt@reqres.in', 'content': '正文内容', 'id': 101, 'title': '新建文章'}
+2026-11-29 15:46:07,692 - INFO - [POST] http://127.0.0.1:8888/posts
+2026-11-29 15:46:07,692 - DEBUG - json
+2026-11-29 15:46:07,692 - DEBUG -   Body(JSON): {'content': '只有内容没标题'}
+2026-11-29 15:46:07,721 - INFO -   Status: 400
+2026-11-29 15:46:07,721 - DEBUG -   Response: {'error': '标题不能为空'}
+2026-11-29 15:46:07,724 - INFO - [POST] http://127.0.0.1:8888/posts
+2026-11-29 15:46:07,724 - DEBUG - json
+2026-11-29 15:46:07,724 - DEBUG -   Body(JSON): {'title': '链路测试文章', 'content': '这是自动化创建内容'}
+2026-11-29 15:46:07,729 - INFO -   Status: 201
+2026-11-29 15:46:07,729 - DEBUG -   Response: {'author': 'eve.holt@reqres.in', 'content': '这是自动化创建内容', 'id': 102, 'title': '链路测试文章'}
+2026-11-29 15:46:07,731 - INFO - [GET] http://127.0.0.1:8888/posts/102
+2026-11-29 15:46:07,736 - INFO -   Status: 200
+2026-11-29 15:46:07,736 - DEBUG -   Response: {'author': 'eve.holt@reqres.in', 'content': '这是自动化创建内容', 'id': 102, 'title': '链路测试文章'}
+2026-11-29 15:46:07,737 - INFO - [DELETE] http://127.0.0.1:8888/posts/102
+2026-11-29 15:46:07,751 - INFO -   Status: 204
+2026-11-29 15:46:07,753 - INFO - [POST] http://127.0.0.1:8888/posts
+2026-11-29 15:46:07,753 - DEBUG - json
+2026-11-29 15:46:07,754 - DEBUG -   Body(JSON): {'title': '链路测试文章', 'content': '这是自动化创建内容'}
+2026-11-29 15:46:07,758 - INFO -   Status: 201
+2026-11-29 15:46:07,758 - DEBUG -   Response: {'author': 'eve.holt@reqres.in', 'content': '这是自动化创建内容', 'id': 103, 'title': '链路测试文章'}
+2026-11-29 15:46:07,759 - INFO - [DELETE] http://127.0.0.1:8888/posts/103
+2026-11-29 15:46:07,762 - INFO -   Status: 204
+2026-11-29 15:46:07,763 - INFO - [GET] http://127.0.0.1:8888/posts/103
+2026-11-29 15:46:07,784 - INFO -   Status: 404
+2026-11-29 15:46:07,785 - DEBUG -   Response: {'error': '文章不存在'}
+2026-11-29 15:46:07,786 - INFO - [DELETE] http://127.0.0.1:8888/posts/103
+2026-11-29 15:46:07,790 - INFO -   Status: 404
+2026-11-29 15:46:07,790 - DEBUG -   Response: {'error': '文章不存在'}
+2026-11-29 15:46:07,792 - INFO - [GET] http://127.0.0.1:8888/posts/999999
+2026-11-29 15:46:07,815 - INFO -   Status: 404
+2026-11-29 15:46:07,815 - DEBUG -   Response: {'error': '文章不存在'}
+2026-11-29 15:46:07,820 - INFO - [POST] http://127.0.0.1:8888/posts
+2026-11-29 15:46:07,821 - DEBUG - json
+2026-11-29 15:46:07,821 - DEBUG -   Body(JSON): {'title': '越权创建'}
+2026-11-29 15:46:07,845 - INFO -   Status: 401
+2026-11-29 15:46:07,846 - DEBUG -   Response: {'error': '未授权'}
+2026-11-29 15:46:07,852 - INFO - [POST] http://127.0.0.1:8888/login
+2026-11-29 15:46:07,852 - DEBUG - json
+2026-11-29 15:46:07,852 - DEBUG -   Body(JSON): {'email': 'eve.holt@reqres.in', 'password': 'cityslicka'}
+2026-11-29 15:46:07,856 - INFO -   Status: 200
+2026-11-29 15:46:07,857 - DEBUG -   Response: {'token': 'test_token_123'}
+2026-11-29 15:46:07,860 - INFO - [POST] http://127.0.0.1:8888/login
+2026-11-29 15:46:07,861 - DEBUG - json
+2026-11-29 15:46:07,861 - DEBUG -   Body(JSON): {'email': 'eve.holt@reqres.in', 'password': 'wrong_password'}
+2026-11-29 15:46:07,865 - INFO -   Status: 401
+2026-11-29 15:46:07,866 - DEBUG -   Response: {'error': '账号或密码错误'}
+2026-11-29 15:46:07,884 - INFO - [POST] http://127.0.0.1:8888/login
+2026-11-29 15:46:07,884 - DEBUG - json
+2026-11-29 15:46:07,884 - DEBUG -   Body(JSON): {'email': 'eve.holt@reqres.in'}
+2026-11-29 15:46:07,888 - INFO -   Status: 401
+2026-11-29 15:46:07,888 - DEBUG -   Response: {'error': '账号或密码错误'}
+2026-11-29 15:46:07,903 - INFO - [POST] http://127.0.0.1:8888/login
+2026-11-29 15:46:07,903 - DEBUG - json
+2026-11-29 15:46:07,904 - DEBUG -   Body(JSON): {'password': 'cityslicka'}
+2026-11-29 15:46:07,924 - INFO -   Status: 401
+2026-11-29 15:46:07,924 - DEBUG -   Response: {'error': '账号或密码错误'}
+2026-11-29 15:46:07,940 - INFO - [POST] http://127.0.0.1:8888/login
+2026-11-29 15:46:07,940 - DEBUG - json
+2026-11-29 15:46:07,940 - DEBUG -   Body(JSON): {}
+2026-11-29 15:46:07,944 - INFO -   Status: 401
+2026-11-29 15:46:07,944 - DEBUG -   Response: {'error': '账号或密码错误'}
+2026-11-29 15:46:07,959 - INFO - [POST] http://127.0.0.1:8888/login
+2026-11-29 15:46:07,959 - DEBUG - json
+2026-11-29 15:46:07,959 - DEBUG -   Body(JSON): {'email': 'eve.holt@reqres.in', 'password': 'cityslicka'}
+2026-11-29 15:46:07,987 - INFO -   Status: 200
+2026-11-29 15:46:07,987 - DEBUG -   Response: {'token': 'test_token_123'}
+2026-11-29 15:46:07,988 - INFO - [GET] http://127.0.0.1:8888/users
+2026-11-29 15:46:07,992 - INFO -   Status: 200
+2026-11-29 15:46:07,992 - DEBUG -   Response: {'data': [{'email': 'eve.holt@reqres.in', 'id': 1}]}
+2026-11-29 15:46:08,006 - INFO - [GET] http://127.0.0.1:8888/users
+2026-11-29 15:46:08,033 - INFO -   Status: 401
+2026-11-29 15:46:08,033 - DEBUG -   Response: {'error': '未授权'}
+2026-11-29 15:51:57,741 - INFO - [POST] http://127.0.0.1:8888/login
+2026-11-29 15:51:57,742 - DEBUG - json
+2026-11-29 15:51:57,742 - DEBUG -   Body(JSON): {'email': 'eve.holt@reqres.in', 'password': 'cityslicka'}
+2026-11-29 15:51:57,753 - INFO -   Status: 200
+2026-11-29 15:51:57,753 - DEBUG -   Response: {'token': 'test_token_123'}
+2026-11-29 15:51:57,758 - INFO - [POST] http://127.0.0.1:8888/login
+2026-11-29 15:51:57,758 - DEBUG - json
+2026-11-29 15:51:57,758 - DEBUG -   Body(JSON): {'email': 'eve.holt@reqres.in', 'password': 'wrong_password'}
+2026-11-29 15:51:57,764 - INFO -   Status: 401
+2026-11-29 15:51:57,764 - DEBUG -   Response: {'error': '账号或密码错误'}
+2026-11-29 15:51:57,779 - INFO - [POST] http://127.0.0.1:8888/login
+2026-11-29 15:51:57,780 - DEBUG - json
+2026-11-29 15:51:57,780 - DEBUG -   Body(JSON): {'email': 'eve.holt@reqres.in'}
+2026-11-29 15:51:57,784 - INFO -   Status: 401
+2026-11-29 15:51:57,785 - DEBUG -   Response: {'error': '账号或密码错误'}
+2026-11-29 15:51:57,798 - INFO - [POST] http://127.0.0.1:8888/login
+2026-11-29 15:51:57,798 - DEBUG - json
+2026-11-29 15:51:57,799 - DEBUG -   Body(JSON): {'password': 'cityslicka'}
+2026-11-29 15:51:57,824 - INFO -   Status: 401
+2026-11-29 15:51:57,824 - DEBUG -   Response: {'error': '账号或密码错误'}
+2026-11-29 15:51:57,840 - INFO - [POST] http://127.0.0.1:8888/login
+2026-11-29 15:51:57,840 - DEBUG - json
+2026-11-29 15:51:57,840 - DEBUG -   Body(JSON): {}
+2026-11-29 15:51:57,844 - INFO -   Status: 401
+2026-11-29 15:51:57,845 - DEBUG -   Response: {'error': '账号或密码错误'}
+2026-11-29 15:51:57,860 - INFO - [POST] http://127.0.0.1:8888/login
+2026-11-29 15:51:57,860 - DEBUG - json
+2026-11-29 15:51:57,861 - DEBUG -   Body(JSON): {'email': 'eve.holt@reqres.in', 'password': 'cityslicka'}
+2026-11-29 15:51:57,866 - INFO -   Status: 200
+2026-11-29 15:51:57,866 - DEBUG -   Response: {'token': 'test_token_123'}
+2026-11-29 15:51:57,868 - INFO - [GET] http://127.0.0.1:8888/users
+2026-11-29 15:51:57,872 - INFO -   Status: 200
+2026-11-29 15:51:57,872 - DEBUG -   Response: {'data': [{'email': 'eve.holt@reqres.in', 'id': 1}]}
+2026-11-29 15:51:57,886 - INFO - [GET] http://127.0.0.1:8888/users
+2026-11-29 15:51:57,902 - INFO -   Status: 401
+2026-11-29 15:51:57,902 - DEBUG -   Response: {'error': '未授权'}
+2026-11-29 15:51:57,918 - INFO - [POST] http://127.0.0.1:8888/login
+2026-11-29 15:51:57,918 - DEBUG - json
+2026-11-29 15:51:57,918 - DEBUG -   Body(JSON): {'email': 'eve.holt@reqres.in', 'password': 'cityslicka'}
+2026-11-29 15:51:57,921 - INFO -   Status: 200
+2026-11-29 15:51:57,922 - DEBUG -   Response: {'token': 'test_token_123'}
+2026-11-29 15:51:57,922 - INFO - [POST] http://127.0.0.1:8888/posts
+2026-11-29 15:51:57,923 - DEBUG - json
+2026-11-29 15:51:57,923 - DEBUG -   Body(JSON): {'title': '新建文章', 'content': '正文内容'}
+2026-11-29 15:51:57,926 - INFO -   Status: 201
+2026-11-29 15:51:57,926 - DEBUG -   Response: {'author': 'eve.holt@reqres.in', 'content': '正文内容', 'id': 104, 'title': '新建文章'}
+2026-11-29 15:51:57,930 - INFO - [POST] http://127.0.0.1:8888/posts
+2026-11-29 15:51:57,931 - DEBUG - json
+2026-11-29 15:51:57,931 - DEBUG -   Body(JSON): {'content': '只有内容没标题'}
+2026-11-29 15:51:57,950 - INFO -   Status: 400
+2026-11-29 15:51:57,951 - DEBUG -   Response: {'error': '标题不能为空'}
+2026-11-29 15:51:57,953 - INFO - [POST] http://127.0.0.1:8888/posts
+2026-11-29 15:51:57,954 - DEBUG - json
+2026-11-29 15:51:57,954 - DEBUG -   Body(JSON): {'title': '链路测试文章', 'content': '这是自动化创建内容'}
+2026-11-29 15:51:57,958 - INFO -   Status: 201
+2026-11-29 15:51:57,959 - DEBUG -   Response: {'author': 'eve.holt@reqres.in', 'content': '这是自动化创建内容', 'id': 105, 'title': '链路测试文章'}
+2026-11-29 15:51:57,960 - INFO - [GET] http://127.0.0.1:8888/posts/105
+2026-11-29 15:51:57,964 - INFO -   Status: 200
+2026-11-29 15:51:57,964 - DEBUG -   Response: {'author': 'eve.holt@reqres.in', 'content': '这是自动化创建内容', 'id': 105, 'title': '链路测试文章'}
+2026-11-29 15:51:57,966 - INFO - [DELETE] http://127.0.0.1:8888/posts/105
+2026-11-29 15:51:57,971 - INFO -   Status: 204
+2026-11-29 15:51:57,974 - INFO - [POST] http://127.0.0.1:8888/posts
+2026-11-29 15:51:57,974 - DEBUG - json
+2026-11-29 15:51:57,974 - DEBUG -   Body(JSON): {'title': '链路测试文章', 'content': '这是自动化创建内容'}
+2026-11-29 15:51:57,996 - INFO -   Status: 201
+2026-11-29 15:51:57,996 - DEBUG -   Response: {'author': 'eve.holt@reqres.in', 'content': '这是自动化创建内容', 'id': 106, 'title': '链路测试文章'}
+2026-11-29 15:51:57,997 - INFO - [DELETE] http://127.0.0.1:8888/posts/106
+2026-11-29 15:51:58,012 - INFO -   Status: 204
+2026-11-29 15:51:58,012 - INFO - [GET] http://127.0.0.1:8888/posts/106
+2026-11-29 15:51:58,027 - INFO -   Status: 404
+2026-11-29 15:51:58,027 - DEBUG -   Response: {'error': '文章不存在'}
+2026-11-29 15:51:58,030 - INFO - [DELETE] http://127.0.0.1:8888/posts/106
+2026-11-29 15:51:58,058 - INFO -   Status: 404
+2026-11-29 15:51:58,058 - DEBUG -   Response: {'error': '文章不存在'}
+2026-11-29 15:51:58,061 - INFO - [GET] http://127.0.0.1:8888/posts/999999
+2026-11-29 15:51:58,089 - INFO -   Status: 404
+2026-11-29 15:51:58,090 - DEBUG -   Response: {'error': '文章不存在'}
+2026-11-29 15:51:58,094 - INFO - [POST] http://127.0.0.1:8888/posts
+2026-11-29 15:51:58,095 - DEBUG - json
+2026-11-29 15:51:58,095 - DEBUG -   Body(JSON): {'title': '越权创建'}
+2026-11-29 15:51:58,099 - INFO -   Status: 401
+2026-11-29 15:51:58,099 - DEBUG -   Response: {'error': '未授权'}
+2026-11-30 10:37:24,903 - INFO - [POST] http://127.0.0.1:8888/login
+2026-11-30 10:37:24,903 - DEBUG - json
+2026-11-30 10:37:24,903 - DEBUG -   Body(JSON): {'email': 'eve.holt@reqres.in', 'password': 'cityslicka'}
+2026-11-30 10:37:24,912 - INFO -   Status: 200
+2026-11-30 10:37:24,912 - DEBUG -   Response: {'token': 'test_token_123'}
+2026-11-30 10:37:24,915 - INFO - [POST] http://127.0.0.1:8888/posts
+2026-11-30 10:37:24,916 - DEBUG - json
+2026-11-30 10:37:24,916 - DEBUG -   Body(JSON): {'title': '新建文章', 'content': '正文内容'}
+2026-11-30 10:37:24,921 - INFO -   Status: 201
+2026-11-30 10:37:24,921 - DEBUG -   Response: {'author': 'eve.holt@reqres.in', 'content': '正文内容', 'id': 101, 'title': '新建文章'}
+2026-11-30 10:37:24,924 - INFO - [POST] http://127.0.0.1:8888/posts
+2026-11-30 10:37:24,924 - DEBUG - json
+2026-11-30 10:37:24,924 - DEBUG -   Body(JSON): {'content': '只有内容没标题'}
+2026-11-30 10:37:24,940 - INFO -   Status: 400
+2026-11-30 10:37:24,941 - DEBUG -   Response: {'error': '标题不能为空'}
+2026-11-30 10:37:24,942 - INFO - [POST] http://127.0.0.1:8888/posts
+2026-11-30 10:37:24,943 - DEBUG - json
+2026-11-30 10:37:24,943 - DEBUG -   Body(JSON): {'title': '链路测试文章', 'content': '这是自动化创建内容'}
+2026-11-30 10:37:24,945 - INFO -   Status: 201
+2026-11-30 10:37:24,945 - DEBUG -   Response: {'author': 'eve.holt@reqres.in', 'content': '这是自动化创建内容', 'id': 102, 'title': '链路测试文章'}
+2026-11-30 10:37:24,946 - INFO - [GET] http://127.0.0.1:8888/posts/102
+2026-11-30 10:37:24,949 - INFO -   Status: 200
+2026-11-30 10:37:24,949 - DEBUG -   Response: {'author': 'eve.holt@reqres.in', 'content': '这是自动化创建内容', 'id': 102, 'title': '链路测试文章'}
+2026-11-30 10:37:24,950 - INFO - [DELETE] http://127.0.0.1:8888/posts/102
+2026-11-30 10:37:24,954 - INFO -   Status: 204
+2026-11-30 10:37:24,956 - INFO - [POST] http://127.0.0.1:8888/posts
+2026-11-30 10:37:24,956 - DEBUG - json
+2026-11-30 10:37:24,956 - DEBUG -   Body(JSON): {'title': '链路测试文章', 'content': '这是自动化创建内容'}
+2026-11-30 10:37:24,959 - INFO -   Status: 201
+2026-11-30 10:37:24,960 - DEBUG -   Response: {'author': 'eve.holt@reqres.in', 'content': '这是自动化创建内容', 'id': 103, 'title': '链路测试文章'}
+2026-11-30 10:37:24,961 - INFO - [DELETE] http://127.0.0.1:8888/posts/103
+2026-11-30 10:37:24,987 - INFO -   Status: 204
+2026-11-30 10:37:24,987 - INFO - [GET] http://127.0.0.1:8888/posts/103
+2026-11-30 10:37:25,003 - INFO -   Status: 404
+2026-11-30 10:37:25,003 - DEBUG -   Response: {'error': '文章不存在'}
+2026-11-30 10:37:25,004 - INFO - [DELETE] http://127.0.0.1:8888/posts/103
+2026-11-30 10:37:25,018 - INFO -   Status: 404
+2026-11-30 10:37:25,019 - DEBUG -   Response: {'error': '文章不存在'}
+2026-11-30 10:37:25,021 - INFO - [GET] http://127.0.0.1:8888/posts/999999
+2026-11-30 10:37:25,034 - INFO -   Status: 404
+2026-11-30 10:37:25,035 - DEBUG -   Response: {'error': '文章不存在'}
+2026-11-30 10:37:25,038 - INFO - [POST] http://127.0.0.1:8888/posts
+2026-11-30 10:37:25,038 - DEBUG - json
+2026-11-30 10:37:25,038 - DEBUG -   Body(JSON): {'title': '越权创建'}
+2026-11-30 10:37:25,066 - INFO -   Status: 401
+2026-11-30 10:37:25,066 - DEBUG -   Response: {'error': '未授权'}
+2026-11-30 10:37:25,069 - INFO - [POST] http://127.0.0.1:8888/login
+2026-11-30 10:37:25,069 - DEBUG - json
+2026-11-30 10:37:25,069 - DEBUG -   Body(JSON): {'email': 'eve.holt@reqres.in', 'password': 'cityslicka'}
+2026-11-30 10:37:25,072 - INFO -   Status: 200
+2026-11-30 10:37:25,073 - DEBUG -   Response: {'token': 'test_token_123'}
+2026-11-30 10:37:25,075 - INFO - [POST] http://127.0.0.1:8888/login
+2026-11-30 10:37:25,076 - DEBUG - json
+2026-11-30 10:37:25,076 - DEBUG -   Body(JSON): {'email': 'eve.holt@reqres.in', 'password': 'wrong_password'}
+2026-11-30 10:37:25,080 - INFO -   Status: 401
+2026-11-30 10:37:25,080 - DEBUG -   Response: {'error': '账号或密码错误'}
+2026-11-30 10:37:25,100 - INFO - [POST] http://127.0.0.1:8888/login
+2026-11-30 10:37:25,100 - DEBUG - json
+2026-11-30 10:37:25,100 - DEBUG -   Body(JSON): {'email': 'eve.holt@reqres.in'}
+2026-11-30 10:37:25,103 - INFO -   Status: 401
+2026-11-30 10:37:25,104 - DEBUG -   Response: {'error': '账号或密码错误'}
+2026-11-30 10:37:25,119 - INFO - [POST] http://127.0.0.1:8888/login
+2026-11-30 10:37:25,119 - DEBUG - json
+2026-11-30 10:37:25,119 - DEBUG -   Body(JSON): {'password': 'cityslicka'}
+2026-11-30 10:37:25,123 - INFO -   Status: 401
+2026-11-30 10:37:25,123 - DEBUG -   Response: {'error': '账号或密码错误'}
+2026-11-30 10:37:25,140 - INFO - [POST] http://127.0.0.1:8888/login
+2026-11-30 10:37:25,140 - DEBUG - json
+2026-11-30 10:37:25,140 - DEBUG -   Body(JSON): {}
+2026-11-30 10:37:25,143 - INFO -   Status: 401
+2026-11-30 10:37:25,144 - DEBUG -   Response: {'error': '账号或密码错误'}
+2026-11-30 10:37:25,158 - INFO - [POST] http://127.0.0.1:8888/login
+2026-11-30 10:37:25,159 - DEBUG - json
+2026-11-30 10:37:25,159 - DEBUG -   Body(JSON): {'email': 'eve.holt@reqres.in', 'password': 'cityslicka'}
+2026-11-30 10:37:25,162 - INFO -   Status: 200
+2026-11-30 10:37:25,162 - DEBUG -   Response: {'token': 'test_token_123'}
+2026-11-30 10:37:25,163 - INFO - [GET] http://127.0.0.1:8888/users
+2026-11-30 10:37:25,190 - INFO -   Status: 200
+2026-11-30 10:37:25,191 - DEBUG -   Response: {'data': [{'email': 'eve.holt@reqres.in', 'id': 1}]}
+2026-11-30 10:37:25,208 - INFO - [GET] http://127.0.0.1:8888/users
+2026-11-30 10:37:25,223 - INFO -   Status: 401
+2026-11-30 10:37:25,223 - DEBUG -   Response: {'error': '未授权'}
+2026-11-30 03:31:46,455 - INFO - [POST] http://127.0.0.1:8888/login
+2026-11-30 03:31:46,456 - DEBUG - json
+2026-11-30 03:31:46,456 - DEBUG -   Body(JSON): {'email': 'eve.holt@reqres.in', 'password': 'cityslicka'}
+2026-11-30 03:31:46,460 - INFO -   Status: 200
+2026-11-30 03:31:46,460 - DEBUG -   Response: {'token': 'test_token_123'}
+2026-11-30 03:31:46,463 - INFO - [POST] http://127.0.0.1:8888/login
+2026-11-30 03:31:46,463 - DEBUG - json
+2026-11-30 03:31:46,463 - DEBUG -   Body(JSON): {'email': 'eve.holt@reqres.in', 'password': 'wrong_password'}
+2026-11-30 03:31:46,466 - INFO -   Status: 401
+2026-11-30 03:31:46,466 - DEBUG -   Response: {'error': '账号或密码错误'}

@@ -1,0 +1,5 @@
+INFO     ApiTest:logging_session.py:11 [POST] http://127.0.0.1:8888/login
+DEBUG    ApiTest:logging_session.py:14 json
+DEBUG    ApiTest:logging_session.py:15   Body(JSON): {'password': 'cityslicka'}
+INFO     ApiTest:logging_session.py:23   Status: 401
+DEBUG    ApiTest:logging_session.py:25   Response: {'error': '账号或密码错误'}

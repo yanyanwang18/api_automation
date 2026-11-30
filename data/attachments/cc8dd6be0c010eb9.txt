@@ -1,0 +1,5 @@
+INFO     ApiTest:logging_session.py:11 [POST] http://127.0.0.1:8888/posts
+DEBUG    ApiTest:logging_session.py:14 json
+DEBUG    ApiTest:logging_session.py:15   Body(JSON): {'content': '只有内容没标题'}
+INFO     ApiTest:logging_session.py:23   Status: 400
+DEBUG    ApiTest:logging_session.py:25   Response: {'error': '标题不能为空'}

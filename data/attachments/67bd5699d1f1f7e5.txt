@@ -1,0 +1,10 @@
+INFO     ApiTest:logging_session.py:11 [POST] http://127.0.0.1:8888/posts
+DEBUG    ApiTest:logging_session.py:14 json
+DEBUG    ApiTest:logging_session.py:15   Body(JSON): {'title': '链路测试文章', 'content': '这是自动化创建内容'}
+INFO     ApiTest:logging_session.py:23   Status: 201
+DEBUG    ApiTest:logging_session.py:25   Response: {'author': 'eve.holt@reqres.in', 'content': '这是自动化创建内容', 'id': 102, 'title': '链路测试文章'}
+INFO     ApiTest:logging_session.py:11 [GET] http://127.0.0.1:8888/posts/102
+INFO     ApiTest:logging_session.py:23   Status: 200
+DEBUG    ApiTest:logging_session.py:25   Response: {'author': 'eve.holt@reqres.in', 'content': '这是自动化创建内容', 'id': 102, 'title': '链路测试文章'}
+INFO     ApiTest:logging_session.py:11 [DELETE] http://127.0.0.1:8888/posts/102
+INFO     ApiTest:logging_session.py:23   Status: 204

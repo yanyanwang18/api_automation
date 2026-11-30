@@ -1,0 +1,1 @@
+{"total":2,"items":[{"uid":"e3bfbece24e3ff081226d4ac5faa0772","name":"test_user","statistic":{"failed":0,"broken":1,"skipped":0,"passed":7,"unknown":0,"total":8}},{"uid":"568db2320e5a525d1bedecc732b70a81","name":"test_posts","statistic":{"failed":0,"broken":0,"skipped":0,"passed":6,"unknown":0,"total":6}}]}

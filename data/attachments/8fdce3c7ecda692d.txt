@@ -1,0 +1,5 @@
+2026-11-30 03:31:46,463 - INFO - [POST] http://127.0.0.1:8888/login
+2026-11-30 03:31:46,463 - DEBUG - json
+2026-11-30 03:31:46,463 - DEBUG -   Body(JSON): {'email': 'eve.holt@reqres.in', 'password': 'wrong_password'}
+2026-11-30 03:31:46,466 - INFO -   Status: 401
+2026-11-30 03:31:46,466 - DEBUG -   Response: {'error': '账号或密码错误'}
