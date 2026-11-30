@@ -34,7 +34,6 @@ jobs:
       uses: simple-elf/allure-report-action@master
       with:
         allure_version: 2.20.1
-
     - name: Start API Service
       run: |
     # 假设你的服务启动命令是 python mock_server.py，并且监听 8888 端口
