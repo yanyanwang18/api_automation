@@ -28,34 +28,48 @@ jobs:
           pip install -r requirements.txt
           pip install pytest pytest-cov allure-pytest requests
 
-      # 4. 安装 Allure 命令行工具
+            # 4. 安装 Allure 命令行工具 (直接用命令行下载，最稳定)
       - name: Install Allure
-        uses: simple-elf/allure-report-action@master
-        with:
-          allure_version: 2.20.1
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y default-jre
+          # 下载 allure 压缩包
+          wget https://github.com/allure-framework/allure2/releases/download/2.27.0/allure-2.27.0.tgz
+          # 解压到本地目录
+          tar -zxvf allure-2.27.0.tgz
+          # 把 allure 的 bin 目录加到系统环境变量里
+          echo "${{ github.workspace }}/allure-2.27.0/bin" >> $GITHUB_PATH
 
-      # 5. 启动 API 服务并运行测试 (关键合并步骤)
+      # 5. 启动 API 服务并运行测试
       - name: Start API Service and Run Tests
         run: |
-          # 启动 mock 服务并重定向日志到文件
           python mock_server.py > server.log 2>&1 &
-          # 等待服务启动
           sleep 5
-          # 运行 pytest
           pytest test_user.py test_posts.py --cov=. --cov-report=html --alluredir=allure_results --tb=short
 
-      # 6. 打印服务日志 (如果测试失败，方便排查)
-      - name: Print Server Log on Failure
-        if: failure()
-        run: cat server.log
-
-      # 7. 上传 Allure 结果
-      - name: Upload Allure Results
+      # 6. 生成并上传 Allure 报告（代替之前的 action）
+      - name: Generate and Upload Allure Report
+        if: always()
+        run: |
+          # 如果 allure_results 存在，就生成 html 报告
+          if [ -d "allure_results" ]; then
+            allure generate allure_results -o allure-report --clean
+          fi
+        # 使用官方标准的上传 artifact 步骤
+      - name: Upload Allure Report
         if: always()
         uses: actions/upload-artifact@v4
         with:
-          name: allure-results
-          path: allure_results/
+          name: allure-html-report
+          path: allure-report/
+
+      # 7. 上传覆盖率报告
+      - name: Upload Coverage Report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: html-coverage-report
+          path: htmlcov/
 
       # 8. 上传覆盖率报告
       - name: Upload Coverage Report

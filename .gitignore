@@ -3,3 +3,6 @@
 allure-results/
 __pycache__/
 *.pyc
+allure_results/
+allure-report/
+htmlcov/
